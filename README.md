@@ -1,2 +1,3 @@
-# test
-a test for github
+# nju:compute biology
+
+homework for njucourse:compute biology
